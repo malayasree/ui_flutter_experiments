@@ -1,0 +1,92 @@
+/ Importing Flutter material package to use material design widgets
+import 'package:flutter/material.dart';
+
+// Define a stateless widget called Exp2aPage
+class Exp2aPage extends StatelessWidget {
+  // Constructor with an optional key parameter
+  const Exp2aPage({super.key});
+
+  // The build method describes the part of the user interface represented by this widget
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      // Adds padding of 16 pixels on all sides
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        // Aligns all child widgets to the start (left side) of the column
+        crossAxisAlignment: CrossAximport 'package:flutter/material.dart'; // to have related flutter components
+
+class Exp2aPage extends StatelessWidget {
+  const Exp2aPage({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.all(16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const Text(
+            "23AG1A05D2",
+            style: TextStyle(
+              fontSize: 22,
+              fontWeight: FontWeight.bold,
+              color: Colors.grey,
+            ),
+          ),
+          const SizedBox(height: 21),
+          Image.network(
+            "https://images.pexels.com/photos/66134/pexels-photo-66134.jpeg",
+            height: 150,
+          ),
+          const SizedBox(height: 20),
+          Container(
+            padding: const EdgeInsets.all(12),
+            decoration: BoxDecoration(
+              color: Colors.amber[200],
+              borderRadius: BorderRadius.circular(9),
+            ),
+            child: const Text("This is inside a Container widget."),
+          ),
+        ],
+      ),
+    );
+  }
+}
+isAlignment.start,
+        children: [
+          // A text widget displaying a heading
+          const Text(
+            "Hello Flutter!",
+            style: TextStyle(
+              fontSize: 22, // Font size of the text
+              fontWeight: FontWeight.bold, // Makes the text bold
+              color: Colors.grey, // Sets text color to grey
+            ),
+          ),
+          // Adds vertical spacing of 21 pixels
+          const SizedBox(height: 21),
+
+          // Displays an image from the internet with a fixed height
+          Image.network(
+            "https://images.pexels.com/photos/66134/pexels-photo-66134.jpeg",
+            height: 150,
+          ),
+          // Adds vertical spacing of 20 pixels
+          const SizedBox(height: 20),
+
+          // A container with padding and decoration, containing a Text widget
+          Container(
+            padding: const EdgeInsets.all(12), // Inner padding inside the container
+            decoration: BoxDecoration(
+              color: Colors.amber[200], // Background color (light amber)
+              borderRadius: BorderRadius.circular(9), // Rounded corners
+            ),
+            // Text inside the container
+            child: const Text("This is inside a Container widget."),
+          ),
+        ],
+      ),
+    );
+  }
+}
