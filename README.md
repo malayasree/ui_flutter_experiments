@@ -39,8 +39,7 @@ Each experiment is designed to demonstrate **key Flutter concepts** in a practic
 ---
 
 ## 🖼 Screenshots
-
-> Replace these with your actual screenshots.
+Screenshots of my output 
 
 | Experiment | Screenshot |
 |------------|------------|
@@ -56,5 +55,5 @@ Each experiment is designed to demonstrate **key Flutter concepts** in a practic
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/SatishPallyvela/experiments-6-10.git
-cd experiments-6-10
+git clone https://github.com/malayasree/ui_flutter_experiments.git
+cd ui_flutter_experiments
